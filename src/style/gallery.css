@@ -1,0 +1,169 @@
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.top-bar h1{
+    margin: 0;
+    color: #333;
+}
+
+.top-bar button{
+
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.add-btn {
+    background-color: royalblue;
+}
+
+.add-btn:hover {
+    background-color: blue;
+}
+
+.edit-btn{
+    background-color: green;
+}
+
+.delete-btn {
+    background-color: crimson;
+}
+
+.cancel-btn {
+    background-color: gray;
+}
+
+.success-msg {
+    margin-top: 15px;
+    padding: 10px;
+    text-align: center;
+    background-color: lightgreen;
+    color: darkgreen;
+    border-radius: 5px;
+}
+
+.info-msg {
+    margin-top: 40px;
+    text-align: center;
+    color: gray;
+    font-size: 18px;
+}
+
+.error-msg {
+    margin: 0 0 8px 0;
+    color: red;
+    font-size: 13px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    /* height: 150px; */
+}
+
+.card h4 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.card-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.card-btns button {
+    width: 100%;
+}
+
+/* Form */
+.pic-form {
+    width: 100%;
+    max-width: 350px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.pic-form h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.pic-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.pic-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-btns {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-btns button {
+    width: 100%;
+}
+
+/* mobile */
+@media (max-width: 600px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+}
